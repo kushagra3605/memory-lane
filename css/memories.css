@@ -1,0 +1,164 @@
+/* MEMORIES PAGE */
+.memories-hero{position:relative;text-align:center;padding:80px 0 70px;overflow:hidden}.memories-hero .eyebrow{justify-content:center}.memories-hero h1{font:500 clamp(48px,6vw,70px) var(--serif);margin-top:22px}.memories-hero h1 em{color:var(--accent)}.memories-hero>p{font-size:13px;color:var(--muted);margin:15px 0 25px}.hero-doodle{position:absolute;right:12%;top:35px;font-size:65px;color:rgba(167,124,85,.16)}
+.memory-workspace{padding:50px 0 110px}.workspace-top{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;border-bottom:1px solid var(--border);padding-bottom:28px}.workspace-top h2{font:500 36px var(--serif);margin-top:12px}.workspace-top p{font-size:11px;color:var(--muted);margin-top:7px}.toolbar{display:flex;gap:12px;margin-top:27px}.search-box{display:flex;align-items:center;gap:10px;flex:1;background:var(--paper);border:1px solid var(--border);padding:0 14px;min-height:45px}.search-box span{font:26px var(--serif);color:var(--accent)}.search-box input{border:0;outline:0;background:transparent;width:100%;font-size:12px;color:var(--dark)}.toolbar select,.field-label select,.field-label input:not([type=file]),.field-label textarea{border:1px solid var(--border);background:var(--paper);padding:12px;color:var(--dark);outline:none;border-radius:2px}.toolbar select{font-size:11px;min-width:145px}.filter-row{display:flex;gap:9px;flex-wrap:wrap;margin:20px 0 50px}.filter-chip{border:1px solid var(--border);background:transparent;padding:9px 15px;border-radius:30px;font-size:10px;color:var(--muted);transition:.2s}.filter-chip:hover,.filter-chip.active{background:var(--dark);border-color:var(--dark);color:white}
+.timeline-container{position:relative;max-width:900px;margin:0 auto}.year-group{display:grid;grid-template-columns:100px 1fr;gap:30px;margin-bottom:45px}.year-label{font:500 28px var(--serif);color:var(--accent);position:sticky;top:110px;height:max-content}.year-memories{border-left:1px solid #d7c9b7;padding-left:30px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 24px}.memory-tile{position:relative;min-width:0}.memory-tile:before{content:"";position:absolute;left:-36px;top:20px;width:11px;height:11px;border-radius:50%;background:var(--accent);border:3px solid var(--bg);box-shadow:0 0 0 1px var(--accent);z-index:2}.memory-polaroid{background:var(--paper);padding:11px 11px 18px;box-shadow:0 10px 30px rgba(65,48,31,.09);transform:rotate(var(--tilt, -1deg));transition:transform .3s,box-shadow .3s;cursor:pointer;height:100%}.memory-tile:nth-child(even) .memory-polaroid{--tilt:1.5deg}.memory-polaroid:hover{transform:translateY(-6px) rotate(0);box-shadow:0 18px 38px rgba(65,48,31,.14)}.memory-image{height:190px;background:#eee6d9;overflow:hidden;display:grid;place-items:center;color:#b7a38c}.memory-image img{width:100%;height:100%;object-fit:cover}.memory-image .no-photo{font:40px var(--serif)}.memory-meta{padding:15px 5px 0}.memory-category{font-size:8px;letter-spacing:1.8px;color:var(--accent);font-weight:700;text-transform:uppercase}.memory-meta h3{font:500 20px var(--serif);margin-top:8px;overflow-wrap:anywhere}.memory-meta p{font-size:11px;line-height:1.65;color:var(--muted);margin-top:7px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}.memory-meta time{display:block;font-size:9px;color:#a89c8f;margin-top:13px}.tile-actions{display:flex;justify-content:flex-end;gap:7px;margin-top:12px}.tiny-action{border:1px solid var(--border);background:transparent;color:var(--muted);padding:6px 9px;font-size:9px}.tiny-action:hover{background:#eee7db;color:var(--dark)}
+.empty-state{display:none;text-align:center;padding:65px 20px;background:rgba(238,230,217,.45);border:1px dashed #d8c9b7}.empty-state.show{display:block}.empty-icon{font-size:45px;color:var(--accent)}.empty-state h3{font:500 28px var(--serif);margin-top:12px}.empty-state p{max-width:380px;margin:10px auto 22px;color:var(--muted);font-size:12px;line-height:1.8}
+.modal{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:min(570px,calc(100% - 28px));margin:auto}.modal::backdrop{background:rgba(37,29,22,.58);backdrop-filter:blur(4px)}.modal[open]{animation:modal-in .25s ease}.modal-card,.detail-card{position:relative;background:var(--bg);padding:30px;max-height:90vh;overflow:auto;box-shadow:0 25px 80px rgba(0,0,0,.2)}@keyframes modal-in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}.modal-heading{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:25px}.modal-heading h2{font:500 30px var(--serif);margin-top:8px}.icon-button{width:34px;height:34px;border:1px solid var(--border);background:var(--paper);font-size:23px;color:var(--brown);line-height:1}.field-label{display:flex;flex-direction:column;gap:8px;font-size:11px;font-weight:600;color:var(--brown);margin-bottom:17px}.field-label input,.field-label select,.field-label textarea{width:100%;font-size:12px;font-weight:400;font-family:var(--sans)}.field-label textarea{resize:vertical;line-height:1.6}.field-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.upload-area{padding:15px;background:#f0e9df;border:1px solid var(--border)}.upload-area .field-label{margin-bottom:10px}.field-label input[type=file]{font-size:10px}.image-preview{min-height:90px;border:1px dashed #c9b69f;background:rgba(255,253,249,.65);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:5px;overflow:hidden;color:var(--accent)}.image-preview img{max-height:180px;max-width:100%;object-fit:contain}.image-preview span{font-size:25px}.image-preview small{font-size:10px;color:var(--muted)}.remove-image{border:0;background:none;color:#9b5b48;font-size:10px;margin-top:8px}.helper-text{display:block;color:var(--muted);font-size:9px;line-height:1.5;margin-top:9px}.form-error{min-height:16px;color:#a34235;font-size:10px;margin-top:9px}.modal-actions{display:flex;justify-content:flex-end;gap:10px;margin-top:12px}.detail-modal{width:min(650px,calc(100% - 28px))}.detail-card{padding:25px}.detail-close{display:block;margin-left:auto}.detail-photo{width:100%;max-height:340px;object-fit:cover;margin:8px 0 22px}.detail-content{padding:0 5px 10px}.detail-content h2{font:500 34px var(--serif);margin:8px 0}.detail-content p{font-size:13px;line-height:1.9;color:var(--muted);white-space:pre-wrap}.detail-date{font-size:10px;color:var(--accent);letter-spacing:1px}.detail-buttons{display:flex;gap:9px;margin-top:22px}.toast{position:fixed;bottom:25px;left:50%;transform:translate(-50%,20px);background:var(--dark);color:white;padding:13px 20px;font-size:11px;opacity:0;pointer-events:none;transition:.3s;z-index:200}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:760px){.memories-hero{padding:65px 0 55px}.workspace-top{align-items:flex-start;flex-direction:column}.workspace-top h2{font-size:31px}.toolbar{flex-direction:column}.toolbar select{height:43px}.filter-row{margin-bottom:35px}.year-group{grid-template-columns:1fr;gap:14px}.year-label{position:static;font-size:25px}.year-memories{padding-left:20px;gap:22px 15px}.memory-tile:before{left:-26px}.memory-image{height:155px}.memory-meta h3{font-size:17px}.modal-card,.detail-card{padding:22px}}
+@media(max-width:480px){.year-memories{grid-template-columns:1fr}.memory-image{height:220px}.field-grid{grid-template-columns:1fr;gap:0}.modal-actions{flex-wrap:wrap}.modal-actions .button{flex:1}.hero-doodle{right:0}}
+
+
+/* =========================================
+   VERTICAL MEMORY ROAD — REPLACES THE GRID
+   Newest memories are rendered first by JS.
+========================================= */
+.timeline-container {
+  max-width: 960px;
+  padding: 12px 0 30px;
+  isolation: isolate;
+}
+
+/* The road and its dashed centre marking */
+.timeline-container::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 34px;
+  transform: translateX(-50%);
+  background: #e7ddcf;
+  border-left: 1px solid #d2c2ad;
+  border-right: 1px solid #d2c2ad;
+  border-radius: 18px;
+}
+.timeline-container::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 3px;
+  transform: translateX(-50%);
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255,253,249,.95) 0 17px,
+    transparent 17px 31px
+  );
+}
+
+.year-group {
+  display: block;
+  position: relative;
+  margin: 0 0 58px;
+}
+.year-label {
+  position: relative;
+  top: auto;
+  width: max-content;
+  margin: 0 auto 30px;
+  padding: 5px 18px;
+  background: var(--bg);
+  border: 1px solid #d9c8b2;
+  border-radius: 30px;
+  font: 600 19px var(--serif);
+  color: var(--accent);
+  z-index: 2;
+}
+.year-memories {
+  display: flex;
+  flex-direction: column;
+  gap: 34px;
+  padding: 0;
+  border: 0;
+}
+.memory-tile {
+  width: calc(50% - 48px);
+  min-width: 0;
+  position: relative;
+}
+.memory-tile:nth-child(odd) {
+  align-self: flex-start;
+}
+.memory-tile:nth-child(even) {
+  align-self: flex-end;
+}
+.memory-tile::before {
+  left: auto;
+  right: -55px;
+  top: 23px;
+  width: 13px;
+  height: 13px;
+  background: var(--accent);
+  border: 3px solid var(--bg);
+  box-shadow: 0 0 0 2px #c9ad8e;
+}
+.memory-tile:nth-child(even)::before {
+  right: auto;
+  left: -55px;
+}
+.memory-polaroid {
+  transform: rotate(var(--tilt, -1deg));
+}
+.memory-tile:nth-child(even) .memory-polaroid {
+  --tilt: 1deg;
+}
+.memory-image {
+  height: 220px;
+}
+.tile-actions {
+  padding-right: 3px;
+}
+
+/* Narrow screens: road moves to the left so cards remain readable */
+@media (max-width: 760px) {
+  .timeline-container {
+    padding: 8px 0 20px 0;
+    max-width: 620px;
+  }
+  .timeline-container::before,
+  .timeline-container::after {
+    left: 17px;
+  }
+  .year-group {
+    margin-bottom: 42px;
+  }
+  .year-label {
+    margin: 0 0 22px 0;
+    margin-left: 0;
+    font-size: 18px;
+  }
+  .year-memories {
+    padding-left: 48px;
+    gap: 25px;
+  }
+  .memory-tile,
+  .memory-tile:nth-child(odd),
+  .memory-tile:nth-child(even) {
+    width: 100%;
+    align-self: stretch;
+  }
+  .memory-tile::before,
+  .memory-tile:nth-child(even)::before {
+    left: -39px;
+    right: auto;
+    top: 22px;
+  }
+  .memory-image {
+    height: 210px;
+  }
+}
+@media (max-width: 480px) {
+  .year-memories {
+    padding-left: 43px;
+  }
+  .memory-tile::before,
+  .memory-tile:nth-child(even)::before {
+    left: -35px;
+  }
+  .memory-image {
+    height: 220px;
+  }
+}

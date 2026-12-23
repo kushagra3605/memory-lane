@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Collect, organize and revisit your personal memories.">
+  <title>My Memories — Memory Lane</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/memories.css">
+</head>
+<body>
+  <div class="page-wipe"></div>
+  <header class="navbar">
+    <a class="brand" href="index.html">memory<span>lane.</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="index.html#about">Our idea</a>
+      <a class="active" href="memories.html">My memories</a>
+      <a class="nav-cta" href="memories.html#memory-list">My journey <span>↓</span></a>
+    </nav>
+  </header>
+
+  <main class="memories-page">
+    <section class="memories-hero section-wrap reveal">
+      <div class="eyebrow"><i></i> YOUR STORY, BEAUTIFULLY KEPT</div>
+      <h1>Collected <em>moments.</em></h1>
+      <p>Every photo has a story. Every story deserves a place.</p>
+      <button class="button button-dark" id="add-memory-top">＋ Add a memory</button>
+      <div class="hero-doodle">✳</div>
+    </section>
+
+    <section class="memory-workspace section-wrap" id="memory-list">
+      <div class="workspace-top">
+        <div><div class="eyebrow"><span>YOUR PERSONAL ARCHIVE</span></div><h2>My memory lane</h2><p id="memory-count">Your moments will live here.</p></div>
+        <button class="button button-dark add-button" id="add-memory">＋ Add memory</button>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box"><span>⌕</span><input type="search" id="search-input" placeholder="Search your memories..." aria-label="Search memories"></label>
+        <select id="sort-select" aria-label="Sort memories">
+          <option value="newest">Newest first</option>
+          <option value="oldest">Oldest first</option>
+          <option value="az">Title A–Z</option>
+        </select>
+      </div>
+      <div class="filter-row" id="category-filters" aria-label="Filter by category">
+        <button class="filter-chip active" data-category="All">All moments</button>
+        <button class="filter-chip" data-category="College">College</button>
+        <button class="filter-chip" data-category="Travel">Travel</button>
+        <button class="filter-chip" data-category="Friends">Friends</button>
+        <button class="filter-chip" data-category="Family">Family</button>
+        <button class="filter-chip" data-category="Achievements">Achievements</button>
+        <button class="filter-chip" data-category="Other">Other</button>
+      </div>
+
+      <div id="timeline-container" class="timeline-container" aria-live="polite"></div>
+      <div id="empty-state" class="empty-state">
+        <div class="empty-icon">✳</div><h3>Your story starts here.</h3>
+        <p>You haven't saved any memories yet. Add your first moment and make this space yours.</p>
+        <button class="button button-dark" id="empty-add">＋ Add your first memory</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="index.html">memory<span>lane.</span></a>
+    <small>© <span data-year></span> Memory Lane</small>
+  </footer>
+
+  <!-- ADD / EDIT FORM -->
+  <dialog class="modal" id="memory-dialog">
+    <form id="memory-form" class="modal-card">
+      <div class="modal-heading"><div><span class="eyebrow">A MOMENT TO KEEP</span><h2 id="form-title">Add a memory</h2></div><button type="button" class="icon-button" data-close aria-label="Close">×</button></div>
+      <input type="hidden" id="memory-id">
+      <label class="field-label">Memory title <input id="memory-title" maxlength="70" required placeholder="e.g. A day to remember"></label>
+      <div class="field-grid">
+        <label class="field-label">Date <input id="memory-date" type="date" required></label>
+        <label class="field-label">Category
+          <select id="memory-category" required>
+            <option value="College">College</option><option value="Travel">Travel</option><option value="Friends">Friends</option><option value="Family">Family</option><option value="Achievements">Achievements</option><option value="Other">Other</option>
+          </select>
+        </label>
+      </div>
+      <label class="field-label">Your story <textarea id="memory-description" rows="4" maxlength="600" placeholder="Write a few words about this moment..."></textarea></label>
+      <div class="upload-area">
+        <label class="field-label">Photograph <input id="memory-image" type="file" accept="image/*"></label>
+        <div class="image-preview" id="image-preview"><span>＋</span><small>Choose a photo to make this memory yours</small></div>
+        <button type="button" class="remove-image" id="remove-image" hidden>Remove photo</button>
+        <small class="helper-text">Images are resized before saving to help fit browser storage. Keep photos reasonably small.</small>
+      </div>
+      <p class="form-error" id="form-error" role="alert"></p>
+      <div class="modal-actions"><button type="button" class="button button-light" data-close>Cancel</button><button type="submit" class="button button-dark">Save memory ↗</button></div>
+    </form>
+  </dialog>
+
+  <!-- MEMORY DETAIL -->
+  <dialog class="modal detail-modal" id="detail-dialog">
+    <article class="detail-card">
+      <button type="button" class="icon-button detail-close" data-close aria-label="Close">×</button>
+      <div id="detail-content"></div>
+    </article>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="js/common.js"></script>
+  <script src="js/memories.js"></script>
+</body>
+</html>
